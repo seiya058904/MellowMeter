@@ -38,7 +38,10 @@
 
 MellowMeter builds on **[LiteMonitor](https://github.com/Diorser/LiteMonitor)**, retaining its compact floating monitor, taskbar layout, colorful readings, and familiar themes. It adds refined grouped settings, local history, and coordinated light/dark styling — without trying to become a full dashboard.
 
-**v0.2.0:** All **32 built-in monitoring items**, **12 themes**, and the original panel/taskbar selections. Settings now create pages on demand, reuse metric editors and apply only changed settings. Solid rounded groups and optional light feedback keep the interface consistent. See the [measured results and remaining limits](docs/settings-fluid-20261030.md).
+**v0.2.0 (latest tagged release):** All **32 built-in monitoring items**, **12 themes**, and the original panel/taskbar selections. In `v0.2.0`, settings create pages on demand, reuse metric editors, and apply only changed settings using solid rounded groups and optional light feedback; see the [v0.2.0 measured results and remaining limits](docs/settings-fluid-20261030.md).
+
+> [!NOTE]
+> **On `main` (pending next release):** The settings design system has switched to the iOS-grouped layout documented in [docs/DESIGN.md](docs/DESIGN.md) and [docs/settings-ios-20261104.md](docs/settings-ios-20261104.md) (with updated captures in [docs/screenshots/ios/](docs/screenshots/ios/)). The `v0.2.0` release packages and the preview screenshots below still reflect `v0.2.0` (`docs/screenshots/fluid/`).
 
 <a id="features"></a>
 
@@ -195,7 +198,7 @@ Further reading: [design direction](docs/DESIGN.md) · [verification and limitat
 
 ## 🧪 Tested — with the edges clearly marked
 
-The current Windows 11 x64 build is checked with **four regression suites**, native package interaction, both package variants and a three-round settings performance comparison. See the [current verification report](docs/settings-fluid-20261030.md) for exact results, source/binary identity and exceptions. Published CI results are available in [Actions](https://github.com/seiya058904/MellowMeter/actions/workflows/build.yml).
+The tagged `v0.2.0` Windows 11 x64 release was checked with **four regression suites**, native package interaction, both package variants and a three-round settings performance comparison; see the [v0.2.0 verification report](docs/settings-fluid-20261030.md) for its exact results, source/binary identity and exceptions. On `main` (pending next release), settings design-system changes and updated checks are documented in [docs/DESIGN.md](docs/DESIGN.md) and [docs/settings-ios-20261104.md](docs/settings-ios-20261104.md). Published CI results are available in [Actions](https://github.com/seiya058904/MellowMeter/actions/workflows/build.yml).
 
 | Covered | Not established by these checks |
 | :--- | :--- |

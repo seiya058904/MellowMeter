@@ -109,7 +109,7 @@ MellowMeter 使用 C#、.NET 8 和 Windows Forms。开发需要 Windows 10/11 x6
 
 当前版本在 Windows 11 x64 上通过四套回归，并使用独立配置检查发布包的实际点击、切换和滚动。性能比较包含三轮测量，区分首次构建和重复交互；密集监控项操作仍有超过 100 ms 的情况，不保证所有机器均有相同表现。
 
-渲染器覆盖模拟的 100%、150% 和 200% 缩放，本机为 175%。物理 DPI 切换、混合 DPI 多显示器、真实睡眠/唤醒、Explorer 重启以及广泛硬件/驱动兼容性仍未验证。具体计数、包校验、性能数据和限制见[本轮报告](docs/settings-fluid-20261030.md)。
+渲染器覆盖模拟的 100%、150% 和 200% 缩放，本机为 175%。物理 DPI 切换、混合 DPI 多显示器、真实睡眠/唤醒、Explorer 重启以及广泛硬件/驱动兼容性仍未验证。`v0.2.0` 正式发布版的具体计数、包校验、性能数据和限制见 [v0.2.0 发布报告](docs/settings-fluid-20261030.md)（上方预览图亦对应 `v0.2.0` 的 `docs/screenshots/fluid/`）；当前 `main` 分支（待下个版本发布）已将设置界面切换至 [docs/DESIGN.md](docs/DESIGN.md) 与 [docs/settings-ios-20261104.md](docs/settings-ios-20261104.md) 所述的新设计体系（新截图见 [docs/screenshots/ios/](docs/screenshots/ios/)）。
 
 ## 上游项目与许可
 
